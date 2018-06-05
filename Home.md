@@ -5,30 +5,30 @@ Inital objectives/Basic Roadmap
 Highest to lowest priority.
 
 
--Set up work environment
+    -Set up work environment
 
--Learn Unity
+    -Learn Unity
 
--Prepare basic framework
+    -Prepare basic framework
 
-      - prepare map outline/ figure out port system
+         - prepare map outline/ figure out port system
 
--Set Up Net Code 
+    -Set Up Net Code 
 
--Set Up Moderator Console
+    -Set Up Moderator Console
 
-    -Different UIs
+        -Different UIs
 
-    -Enable/disable Systems
+        -Enable/disable Systems
 
--Create units
+    -Create units
 
--Create hex grid and interactions
+    -Create hex grid and interactions
 
--Create moves
+    -Create moves
 
--Terrain modifiers
+    -Terrain modifiers
 
--Unit Interactions
+    -Unit Interactions
 
--AI
+    -AI
